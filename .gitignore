@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+.eggs/
+
+# Env / build
+.env
+.venv/
+venv/
+ENV/
+build/
+dist/
+
+# Checkpoints / weights
+*.pt
+*.ckpt
+*.tar.gz
+checkpoints/
+
+# Data & models
+data/
+models/
+results/
+repos/
+sync/
+
+# Logs & outputs
+logs/
+log/
+outputs/
+tensorboard_log/
+wandb/
+.history/
+
+# Tools
+.vscode/
+.claude/
+.DS_Store
+*.swp
+*.lock
+*.parquet
+*ossutil*
+.gradio/
+.gemini/

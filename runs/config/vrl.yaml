@@ -1,0 +1,23 @@
+# CoVRL config overrides default ppo_trainer.yaml
+
+hydra:
+  searchpath:
+    - file://verl/trainer/config
+
+defaults:
+  - ppo_trainer
+  - _self_
+
+actor_rollout_ref:
+  actor:
+    _target_: src.config.CoVRLActorConfig
+
+    compact_filtering: True
+    distill_kl_loss_coef: 1
+    nll_loss_coef: 1.0
+
+  rollout:
+    _target_: src.config.CoVRLRolloutConfig
+
+    skip_tokenizer_init: False
+    prior_posterior_ratio: 0.5

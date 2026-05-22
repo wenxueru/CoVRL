@@ -1,0 +1,2 @@
+data/val/**/*.parquet filter=lfs diff=lfs merge=lfs -text
+data/WebInstruct-verified/**/*.parquet filter=lfs diff=lfs merge=lfs -text
